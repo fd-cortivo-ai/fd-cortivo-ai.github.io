@@ -1,0 +1,170 @@
+# Publicações, do Currículo Lattes (versão de janeiro de 2026).
+# type: journal (artigo em periódico) | chapter (capítulo de livro) | conference (trabalho completo em anais)
+# authors: como no Lattes; **...** marca o seu nome (aparece em negrito).
+# A página separa por tipo e, dentro de cada tipo, ordena do ano mais novo ao mais antigo.
+
+items:
+  # ---------------- Artigos completos em periódicos ----------------
+  - type: journal
+    year: 2025
+    authors: "DE LIMA OLIVEIRA, ANDRÉA; RUDORFF, NATÁLIA; SATHYENDRANATH, SHUBHA; **DALL CORTIVO, FABIO**; VIANNA RODRIGUES, SILVANA; SUDATTI, DANIELA; FERNANDES, LUCIANO FELÍCIO; BRANDINI, FREDERICO; KAMPEL, MILTON"
+    title: "Advancing regional satellite-based assessment of phytoplankton size structure in a subtropical Bight"
+    venue: "International Journal of Remote Sensing, v.46, p.8784–8819"
+
+  - type: journal
+    year: 2025
+    authors: "OLIVEIRA, ANDRÉA DE LIMA; RUDORFF, NATÁLIA; SATHYENDRANATH, SHUBHA; **Cortivo, Fabio Dall**; RODRIGUES, SILVANA VIANNA; SUDATTI, DANIELA; KAMPEL, MILTON"
+    title: "Phytoplankton size structure in a subtropical area from ocean colour and its applications"
+    venue: "Journal of Marine Systems, v.248, p.104036"
+
+  - type: journal
+    year: 2022
+    authors: "MEDEIROS, THAIS ANDRADE GALVÃO; ZOFFOLI, MARÍA LAURA; FROUIN, ROBERT; **CORTIVO, FÁBIO DALL**; CESAR, GABRIEL MOIANO; KAMPEL, MILTON"
+    title: "Bio-optical properties of the Brazilian Abrolhos Bank's shallow coral-reef waters"
+    venue: "Frontiers in Remote Sensing, v.3, 986013"
+
+  - type: journal
+    year: 2021
+    authors: "RISKALLA LEAL, PHILIPE; DE PAULA SOUZA E GUIMARÃES, RICARDO JOSÉ; **DALL CORTIVO, Fábio**; SANTOS ARAÚJO PALHARINI, RAYANA; KAMPEL, MILTON"
+    title: "A new approach to detect extreme events: a case study using remotely-sensed precipitation time-series data"
+    venue: "Remote Sensing Applications: Society and Environment, v.24, p.100618"
+
+  - type: journal
+    year: 2016
+    authors: "DE LIMA, GLAUSTON R. T.; SANTOS, LEONARDO B. L.; DE CARVALHO, TIAGO J.; CARVALHO, ADENILSON R.; **CORTIVO, FÁBIO D.**; SCOFIELD, GRAZIELA B.; NEGRI, ROGÉRIO G."
+    title: "An operational dynamical neuro-forecasting model for hydrological disasters"
+    venue: "Modeling Earth Systems and Environment, v.2, p.1–9"
+
+  - type: journal
+    year: 2016
+    authors: "SILVA, M. R.; SANTOS, L. B. L.; SCOFIELD, G. B.; **Cortivo, Fabio Dall**"
+    title: "Using an Artificial Neural Network for Hidrological Warnings on the Claro River in Caraguatatuba, São Paulo State"
+    venue: "Anuário do Instituto de Geociências (UFRJ), v.39(1), p.23–31"
+
+  - type: journal
+    year: 2015
+    authors: "**CORTIVO, F. D.**; CHALHOUB, E. S.; CAMPOS VELHO, H. F.; KAMPEL, M."
+    title: "Chlorophyll profile estimation in ocean waters by a set of artificial neural networks"
+    venue: "Computer Assisted Methods in Engineering and Science (CAMES), v.22, p.63–88"
+
+  - type: journal
+    year: 2012
+    authors: "**DALL CORTIVO, F.**; CHALHOUB, E. S.; CAMPOS VELHO, H. F."
+    title: "Estimativa do Perfil da Concentração de Clorofila em Águas Naturais Através de um Perceptron de Múltiplas Camadas"
+    venue: "TEMA – Tendências em Matemática Aplicada e Computacional, v.13, p.233–246"
+
+  # ---------------- Capítulos de livros ----------------
+  - type: chapter
+    year: 2019
+    authors: "KAMPEL, M.; RUDORFF, N. M.; **CORTIVO, F. D.**; SANTOS, J. F. C.; FREITAS, L. B.; CESAR, G. M.; VALERIO, A. M."
+    title: "Caracterização Sazonal de Campos Superficiais Estimados por Sensoriamento Remoto na Bacia Sedimentar de Sergipe-Alagoas"
+    venue: "In: Ambiente Pelágico da Bacia de Sergipe-Alagoas, ed.1. São Cristóvão: Editora Federal de Sergipe, v.3, p.179–221"
+
+  # ---------------- Trabalhos completos em anais ----------------
+  - type: conference
+    year: 2025
+    authors: "**Cortivo, F. D.**; PAIVA, V. G.; KAMPEL, M."
+    title: "Estudo do desempenho de redes neurais artificiais na construção de séries longas de concentração de clorofila-a na superfície do mar"
+    venue: "XXI Simpósio Brasileiro de Sensoriamento Remoto (SBSR), Salvador"
+
+  - type: conference
+    year: 2025
+    authors: "MEDEIROS, THAIS ANDRADE GALVÃO; **Cortivo, F. D.**; Araujo, J. C.; PAIVA, V. G.; Seoane, J. C. S.; KAMPEL, M."
+    title: "Shallow water bathymetry retrieval using machine learning algorithms for hyperspectral PRISMA imagery"
+    venue: "XXI Simpósio Brasileiro de Sensoriamento Remoto (SBSR), Salvador"
+
+  - type: conference
+    year: 2025
+    authors: "GUIMARAES, V. L.; SANTANNA, S. J. S.; MURA, J. C.; **CORTIVO, F. D.**; KAMPEL, M."
+    title: "U-Net e Random Forest para identificação de feição de óleo na superfície do mar em imagem SAR Sentinel 1: vazamento no FPSO P-58"
+    venue: "Simpósio Brasileiro de Geoinformática (GEOINFO 2025), São José dos Campos"
+
+  - type: conference
+    year: 2025
+    authors: "PAIVA, V. G.; KAMPEL, M.; **CORTIVO, F. D.**"
+    title: "Variabilidade espaço-temporal da frente subtropical de plataforma em superfície ao longo da plataforma continental da Bacia de Santos"
+    venue: "XXI Simpósio Brasileiro de Sensoriamento Remoto (SBSR), Salvador"
+
+  - type: conference
+    year: 2023
+    authors: "KAMPEL, M.; PAIVA, V. G.; SILVA, P. V. M.; **DALL CORTIVO, F.**"
+    title: "Análise de tendência de variáveis meteoceanográficas estimadas por satélite na Bacia de Santos"
+    venue: "XX Simpósio Brasileiro de Sensoriamento Remoto (SBSR), Florianópolis, v.20, p.1624–1627"
+
+  - type: conference
+    year: 2023
+    authors: "OLIVEIRA, A. L.; RUDORFF, N. M.; SATHYENDRANATH, S.; **DALL CORTIVO, F.**; KAMPEL, M."
+    title: "Assessing phytoplankton size classes from satellite in a coastal region of the South Brazil Bight"
+    venue: "XX Simpósio Brasileiro de Sensoriamento Remoto (SBSR), Florianópolis, v.20, p.1600–1603"
+
+  - type: conference
+    year: 2023
+    authors: "**DALL CORTIVO, F.**; KAMPEL, M."
+    title: "Estudo do desempenho de redes neurais artificiais na construção de séries longas de reflectância de sensoriamento remoto"
+    venue: "XX Simpósio Brasileiro de Sensoriamento Remoto (SBSR), Florianópolis, v.20, p.2033–2036"
+
+  - type: conference
+    year: 2023
+    authors: "SILVA, P. V. M.; KAMPEL, M.; PAIVA, V. G.; **DALL CORTIVO, F.**"
+    title: "Evolução temporal da interação entre a concentração de clorofila-a na superfície do mar e a temperatura da superfície do mar na plataforma continental sudeste brasileira"
+    venue: "XX Simpósio Brasileiro de Sensoriamento Remoto (SBSR), Florianópolis, v.20, p.2450–2453"
+
+  - type: conference
+    year: 2023
+    authors: "RUDORFF, N. M.; OLIVEIRA, A. L.; **DALL CORTIVO, F.**; DETONI, A. M. S.; PAIVA, V. G.; SILVA, P. V. M.; SANTOS, J. F. C.; CESAR, G. M.; VALERIO, A. M.; PERERIRA, F. R. S.; KAMPEL, M."
+    title: "Propriedades bio-ópticas na Bacia de Santos e estimativa de produtos de cor do oceano por satélite"
+    venue: "XX Simpósio Brasileiro de Sensoriamento Remoto (SBSR), Florianópolis, v.20, p.1874–1877"
+
+  - type: conference
+    year: 2015
+    authors: "KAMPEL, MILTON; FREITAS, LUCAS B.; DELCOURT, F. T.; **CORTIVO, F. D.**; VALERIO, LARISSA P.; ZOFFOLI, M. L.; RUDORFF, NATALIA M."
+    title: "Caracterização e análise ambiental da Bacia de Santos com base no processamento de campos oceânicos superficiais estimados por satélites"
+    venue: "XVII Simpósio Brasileiro de Sensoriamento Remoto (SBSR), João Pessoa, p.3596–3603"
+
+  - type: conference
+    year: 2015
+    authors: "RUDORFF, NATALIA M.; KAMPEL, MILTON; VALERIO, LARISSA P.; OLIVEIRA, M. F.; **CORTIVO, F. D.**; ZOFFOLI, M. L.; FREITAS, L. R."
+    title: "Variabilidade espacial dos constituintes bio-ópticos e comparação de produtos de cor do oceano in situ e MODIS-Aqua na plataforma e talude do Espírito Santo (ES)"
+    venue: "XVII Simpósio Brasileiro de Sensoriamento Remoto (SBSR), João Pessoa, p.925–932"
+
+  - type: conference
+    year: 2014
+    authors: "KAMPEL, M.; RUDORFF, N. M.; **CORTIVO, F. D.**; FREITAS, L. B.; VALERIO, L. P."
+    title: "Caracterização do ciclo sazonal de clorofila na bacia de Sergipe-Alagoas a partir de dados de satélite"
+    venue: "VII Simpósio Regional de Geoprocessamento e Sensoriamento Remoto (GEONORDESTE), Aracaju"
+
+  - type: conference
+    year: 2014
+    authors: "KAMPEL, MILTON; RUDORFF, NATALIA M.; **DALL CORTIVO, FABIO**; FREITAS, LUCAS B.; VALERIO, LARISSA P."
+    title: "Satellite chlorophyll-<i>a</i> annual bloom characterization in Northeast Brazil, western tropical Atlantic"
+    venue: "SPIE Asia Pacific Remote Sensing, Beijing, Proc. SPIE v.9261, 92610L"
+
+  - type: conference
+    year: 2012
+    authors: "**Cortivo, Fabio Dall**; CHALHOUB, EZZAT S.; Campos Velho, Haroldo F."
+    title: "A committee of MLP with adaptive slope parameter trained by the quasi-Newton method to solve problems in hydrologic optics"
+    venue: "International Joint Conference on Neural Networks (IJCNN 2012), Brisbane, p.1–8"
+
+  - type: conference
+    year: 2012
+    authors: "VALERIO, L. P.; KAMPEL, M.; **CORTIVO, F. D.**; ORTIZ, G. P."
+    title: "Análise temporal da concentração de clorofila-a a superfície do mar na região oceânica sudeste brasileira"
+    venue: "V Congresso Brasileiro de Oceanografia, Rio de Janeiro, p.1321–1325"
+
+  - type: conference
+    year: 2012
+    authors: "**CORTIVO, F. D.**; SANTOS, L. B. L."
+    title: "Comparação entre um Algoritmo Genético e uma Rede Neural Artificial na Estimativa de Parâmetros em Oscilações Harmônicas"
+    venue: "XXXIV Congresso Nacional de Matemática Aplicada e Computacional (CNMAC), Águas de Lindóia, v.1, p.1147–1153"
+
+  - type: conference
+    year: 2012
+    authors: "**Cortivo, F. D.**; CHALHOUB, E. S.; CAMPOS VELHO, H. F."
+    title: "Comparisons of two learning strategies for a supervised neural network"
+    venue: "1st International Symposium on Uncertainty Quantification and Stochastic Modeling (Uncertainties 2012), Maresias, v.1, p.366–380"
+
+  - type: conference
+    year: 2010
+    authors: "**CORTIVO, F. D.**; CHALHOUB, E. S.; SILVA, J. D. S.; CAMPOS VELHO, H. F."
+    title: "Estimativa do Albedo de Espalhamento Simples Usando Uma Rede Neural de Múltiplas Camadas"
+    venue: "XXXIII Congresso Nacional de Matemática Aplicada e Computacional (CNMAC), Águas de Lindóia, v.3, p.411–417"

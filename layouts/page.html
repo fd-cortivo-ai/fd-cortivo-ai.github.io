@@ -1,0 +1,14 @@
+{{ define "main" }}
+<article class="page">
+  <header class="page-header">
+    <h1>{{ .Title }}</h1>
+    {{ with .Description }}<p class="lead">{{ . }}</p>{{ end }}
+  </header>
+  <div class="content">
+    {{ .Content }}
+  </div>
+  {{ if eq .Section "software" }}
+    {{ with .Parent }}<p class="back"><a href="{{ .RelPermalink }}">{{ T "software_back" }}</a></p>{{ end }}
+  {{ end }}
+</article>
+{{ end }}

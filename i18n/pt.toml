@@ -1,0 +1,41 @@
+[nav_about]
+other = "sobre"
+
+[nav_publications]
+other = "publicações"
+
+[nav_software]
+other = "software"
+
+[theme_toggle]
+other = "Alternar tema claro/escuro"
+
+[email]
+other = "E-mail"
+
+[scholar]
+other = "Google Acadêmico"
+
+[lattes]
+other = "Currículo Lattes"
+
+[publications_source]
+other = "Artigos, capítulos e trabalhos completos em anais, do Currículo Lattes (janeiro de 2026). Veja também:"
+
+[software_more]
+other = "Ver detalhes"
+
+[software_back]
+other = "← Voltar para software"
+
+[updated]
+other = "Atualizado em"
+
+[pub_journal]
+other = "Artigos em periódicos"
+
+[pub_chapter]
+other = "Capítulos de livro"
+
+[pub_conference]
+other = "Trabalhos completos em anais"

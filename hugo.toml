@@ -1,0 +1,48 @@
+# Site pessoal de Fábio Dall Cortivo (Hugo, layout próprio, PT/EN)
+# Prévia local: hugo server   (abre em http://localhost:1313/)
+
+# Endereço do site no GitHub Pages
+baseURL = "https://fd-cortivo-ai.github.io/"
+
+# Português na raiz (/), inglês em /en/
+defaultContentLanguage = "pt"
+defaultContentLanguageInSubdir = false
+
+# Sem páginas de tags/categorias (o site não usa)
+disableKinds = ["taxonomy", "term"]
+
+[languages]
+  [languages.pt]
+    label = "Português"
+    locale = "pt-BR"
+    title = "Fábio Dall Cortivo"
+    weight = 1
+  [languages.en]
+    label = "English"
+    locale = "en"
+    title = "Fábio Dall Cortivo"
+    weight = 2
+
+[params]
+  # Nome no topo da página inicial: primeiro nome em negrito, o resto normal
+  firstName = "Fábio"
+  lastName = "Dall Cortivo"
+
+  # Foto: coloque o arquivo em static/img/ com este nome.
+  # Sem o arquivo, a página mostra as iniciais no lugar da foto.
+  photo = "img/foto.jpg"
+
+  # Contato e perfis
+  email = "fabio.cortivo@inpe.br"
+  lattes = "http://lattes.cnpq.br/2843177061335707"
+  scholar = "https://scholar.google.com.br/citations?user=1aj-oysAAAAJ"
+
+  # Estatísticas de visitas (GoatCounter, sem cookies).
+  # [PREENCHER] o código da sua conta: para https://CODIGO.goatcounter.com, escreva "CODIGO".
+  # Vazio: sem estatísticas. O script só entra no site publicado (hugo),
+  # não na prévia (hugo server), para as suas visitas de teste não contarem.
+  goatcounter = "cortivoai"
+
+[markup.goldmark.renderer]
+  # Permite HTML dentro dos arquivos .md
+  unsafe = true

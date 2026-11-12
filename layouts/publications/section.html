@@ -1,0 +1,38 @@
+{{ define "main" }}
+<article class="page">
+  <header class="page-header">
+    <h1>{{ .Title }}</h1>
+  </header>
+  <div class="content">
+    {{ .Content }}
+    <p class="note">
+      {{ T "publications_source" }}
+      <a href="{{ site.Params.lattes }}" rel="noopener">{{ T "lattes" }}</a>
+      · <a href="{{ site.Params.scholar }}" rel="noopener">{{ T "scholar" }}</a>
+    </p>
+  </div>
+
+  {{/* data/publications.yaml: um grupo por tipo, na ordem abaixo; dentro do grupo, ano mais novo primeiro */}}
+  {{ $items := site.Data.publications.items }}
+  {{ range $type := slice "journal" "chapter" "conference" }}
+    {{ $group := sort (where $items "type" $type) "year" "desc" }}
+    {{ with $group }}
+    <section class="pub-group">
+      <h2>{{ T (printf "pub_%s" $type) }}<span class="count">({{ len . }})</span></h2>
+      <ol class="pubs">
+        {{ range . }}
+        <li>
+          <span class="pub-year">{{ .year }}</span>
+          <span>
+            <span class="pub-title">{{ .title | safeHTML }}</span>
+            {{ with .authors }}<span class="pub-authors">{{ . | markdownify }}</span>{{ end }}
+            {{ with .venue }}<span class="pub-venue">{{ . }}</span>{{ end }}
+          </span>
+        </li>
+        {{ end }}
+      </ol>
+    </section>
+    {{ end }}
+  {{ end }}
+</article>
+{{ end }}

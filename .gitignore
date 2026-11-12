@@ -1,0 +1,7 @@
+# Saída do Hugo (gerada no build; o GitHub Actions gera de novo)
+/public/
+/resources/
+.hugo_build.lock
+
+# Arquivos de trabalho das figuras (o site usa as cópias em static/img/)
+/figuras/

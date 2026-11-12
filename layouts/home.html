@@ -1,0 +1,23 @@
+{{ define "main" }}
+<section class="profile">
+  <h1 class="name"><b>{{ site.Params.firstName }}</b> {{ site.Params.lastName }}</h1>
+  {{ with .Params.subtitle }}<p class="subtitle">{{ . | markdownify }}</p>{{ end }}
+  <hr class="rule">
+
+  <div class="about">
+    <figure class="photo">
+      {{ $p := site.Params.photo }}
+      {{ if and $p (fileExists (printf "static/%s" $p)) }}
+        <img src="{{ $p | relURL }}" alt="{{ site.Params.firstName }} {{ site.Params.lastName }}">
+      {{ else }}
+        <div class="initials" aria-hidden="true">FDC</div>
+      {{ end }}
+    </figure>
+    <div class="bio">
+      {{ .Content }}
+    </div>
+  </div>
+
+  {{ partial "social.html" . }}
+</section>
+{{ end }}

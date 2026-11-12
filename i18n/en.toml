@@ -1,0 +1,41 @@
+[nav_about]
+other = "about"
+
+[nav_publications]
+other = "publications"
+
+[nav_software]
+other = "software"
+
+[theme_toggle]
+other = "Toggle light/dark theme"
+
+[email]
+other = "E-mail"
+
+[scholar]
+other = "Google Scholar"
+
+[lattes]
+other = "Lattes CV"
+
+[publications_source]
+other = "Journal articles, book chapters and full conference papers, from the Lattes CV (January 2026). See also:"
+
+[software_more]
+other = "Details"
+
+[software_back]
+other = "← Back to software"
+
+[updated]
+other = "Last updated"
+
+[pub_journal]
+other = "Journal articles"
+
+[pub_chapter]
+other = "Book chapters"
+
+[pub_conference]
+other = "Full papers in conference proceedings"
